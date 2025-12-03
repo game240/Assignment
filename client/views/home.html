@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <div>
+      <div>
+        <div>
+          <h1>화상회의 방 목록</h1>
+          <p id="userInfo">접속 ID: 로딩중...</p>
+        </div>
+        <button id="logout">로그아웃</button>
+      </div>
+
+      <div>
+        <button id="createRoomBtn">방 만들기</button>
+      </div>
+
+      <div>
+        <h2>전체 방 목록</h2>
+        <div id="roomsList">
+          <div class="loading">로딩중...</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="/public/home.js" defer></script>
+  </body>
+</html>

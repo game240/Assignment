@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>화상회의</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <div>
+      <div>
+        <div id="videoGrid">
+          <!-- 비디오가 여기에 동적으로 추가됩니다 -->
+        </div>
+        <div>
+          <button class="control-btn" id="toggleCamera" title="카메라 끄기/켜기">
+            카메라 끄기
+          </button>
+          <button class="control-btn" id="toggleMic" title="마이크 끄기/켜기">마이크 끄기</button>
+        </div>
+      </div>
+
+      <div>
+        <div>
+          <h3>채팅</h3>
+          <button id="leaveBtn">나가기</button>
+        </div>
+        <div id="chatMessages"></div>
+        <div>
+          <input type="text" id="chatInput" placeholder="메시지를 입력하세요..." />
+          <button id="sendBtn">전송</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 설정 패널 -->
+    <div id="settingsPanel">
+      <h4>카메라 및 마이크 설정</h4>
+      <div>
+        <label>카메라</label>
+        <select id="cameraSelect"></select>
+      </div>
+      <div>
+        <label>마이크</label>
+        <select id="micSelect"></select>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/public/room.js" defer></script>
+  </body>
+</html>
